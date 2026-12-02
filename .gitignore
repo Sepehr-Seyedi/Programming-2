@@ -6,3 +6,6 @@
 *.fa
 *.gz
 data/
+.venv/
+.venv/
+.ipynb_checkpoints/
