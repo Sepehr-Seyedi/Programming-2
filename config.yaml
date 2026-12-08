@@ -1,0 +1,2 @@
+data_path: ~/data/eeg_data.csv
+covid_data_dir: ~/data/10k_synthea_covid19_csv
